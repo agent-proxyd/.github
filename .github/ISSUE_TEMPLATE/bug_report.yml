@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a defect that is not a security vulnerability.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report a security vulnerability here.
+        Use GitHub private vulnerability reporting instead.
+        Read SECURITY.md in this repository.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: State the observed result.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give the smallest sequence that shows the problem.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Give the release tag or the commit SHA.
+  - type: textarea
+    id: deployment
+    attributes:
+      label: Deployment
+      description: Give the distribution and the relevant config with all secrets removed.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Remove all tokens, credentials, and secrets before you paste.

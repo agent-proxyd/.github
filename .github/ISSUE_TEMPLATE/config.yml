@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security report
+    url: https://github.com/agent-proxyd/.github/blob/main/SECURITY.md
+    about: Use GitHub private vulnerability reporting on the affected repository. Do not open a public issue.
